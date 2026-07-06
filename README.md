@@ -1,20 +1,34 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Weather Intelligence App
 
-# Run and deploy your AI Studio app
+## Description
+A Weather Intelligence App built using Google AI Studio App Build.
 
-This contains everything you need to run your app locally.
+## Features
+- Search weather by city
+- Current weather
+- 7-day forecast
+- Weather recommendations
+- Error handling for invalid cities
 
-View your app in AI Studio: https://ai.studio/apps/969e40a4-6be2-46c9-9ef7-75fc2c2f7be5
+## APIs Used
+- Open-Meteo Geocoding API
+- Open-Meteo Forecast API
 
-## Run Locally
+## Deployment
 
-**Prerequisites:**  Node.js
+Google AI Studio
+→ GitHub
+→ Cloudflare Pages
 
+## Build Settings
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+Framework: None
+Build Command:
+npm run build
+
+Output Directory:
+dist
+
+## Live URL
+
+https://your-project.pages.dev
