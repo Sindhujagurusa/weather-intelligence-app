@@ -31,4 +31,4 @@ dist
 
 ## Live URL
 
-[https://weather-intelligence-app-ej2.pages.dev/]
+https://weather-intelligence-app-ej2.pages.dev/
